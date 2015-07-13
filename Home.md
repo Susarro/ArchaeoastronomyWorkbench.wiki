@@ -17,10 +17,12 @@ Archaeoastronomy Workbench es una aplicación, en desarrollo, que:
 
 # Notas
 
-En lo sucesivo, es importante señalar que equinoccio no se refiere al equinoccio astronómico o verdadero (es decir, cuando la declinación solar es nula) sino al punto medio, en días, entre los solsticios (poner referencia). 
+En lo sucesivo, es importante señalar que equinoccio no se refiere al equinoccio astronómico o verdadero (es decir, cuando la declinación solar es nula) sino al punto medio, en días, entre los solsticios [1]. 
 
-También, que los valores de año son un valor entero que será positivo para años posteriores al cambio de era o negativos antes del cambio de era. El valor 0 equivale al 1 a.C. A partir de 1582 el año se refiere al calendario Gregoriano, mientras que antes de esa fecha, incluso antes del cambio de era, se refiere al calendario Juliano [1].
+También, que los valores de año son un valor entero que será positivo para años posteriores al cambio de era o negativos antes del cambio de era. El valor 0 equivale al 1 a.C. A partir de 1582 el año se refiere al calendario Gregoriano, mientras que antes de esa fecha, incluso antes del cambio de era, se refiere al calendario Juliano [2].
 
 # Referencias
 
-[1] [Fecha Juliana y calendarios Gregoriano y Juliano]( http://asturiense.blogspot.com.es/2011/09/fecha-juliana-y-calendarios-gregoriano.html)
+[1] GONZÁLEZ, M.A., [La génesis del calendario: el calendario prehistórico](http://asturiense.blogspot.com.es/2011/11/la-genesis-del-calendario-el-calendario.html), Asturiensis Prouincia Indigena, 2011
+
+[2] GONZÁLEZ, M.A., [Fecha Juliana y calendarios Gregoriano y Juliano]( http://asturiense.blogspot.com.es/2011/09/fecha-juliana-y-calendarios-gregoriano.html), Asturiensis Prouincia Indigena, 2011
