@@ -1,0 +1,76 @@
+1.- Introducción
+
+Archaeoastronomy Work Bench es una aplicación, en desarrollo, que:
+
+a.-  Proporciona herramientas geodésicas, estadísticas y gráficas para el estudio del potencial astronómico de direcciones reconocidas en restos arqueológicos bien en relación con el paisaje, bien por la orientación de las estructuras o elementos que lo integran.
+
+b.- Permite obtener de manera gráfica y numérica la evolución en el tiempo de las coordenadas ecuatoriales (DE y AR) y horizontales (A y h) del Sol, la Luna, los planetas visibles a simple vista (Mercurio, Venus, Marte, Júpiter y Saturno) o las estrellas incluidas en el catálogo.
+
+c.- Permite determinar la fecha en la que se producen los fenómenos heliacos y acrónicos de las estrellas incluidas en el catálogo.
+
+d.- Permite determinar la fecha en la que se produce la primera aparición u ocultación de la Luna a partir del acontecimiento de un solsticio, equinoccio o fiesta de media estación. 
+
+e.- Permite determinar la conjunción entre Saturno y Aldebarán.
+
+f.- permite obtener las fechas en las que se producen los solsticios, equinoccios y fiestas de media estación para un año especificado.
+
+NOTAS: 
+En lo sucesivo, es importante señalar que equinoccio no se refiere al equinoccio astronómico o verdadero (es decir, cuando la declinación solar es nula) sino al punto medio, en días, entre los solsticios (poner referencia). También, que los valores de año son un valor entero que será positivo para años posteriores al cambio de era o negativos antes del cambio de era. El valor 0 equivale al 1 a.C. Buscar refrencia año Juliano vs Gregoriano
+
+
+2.- Estudio
+
+
+Un Estudio es un conjunto homogéneo de direcciones celestes que vamos a analizar con el fin de obtener su patrón de alineamientos principales y poder valorar la intencionalidad respecto a un esquema definido por  solsticios, equinoccios, fiestas de media estación y lunasticios. Este conjunto puede ser una población de orientaciones del eje principal de cierto tipo de monumentos, o de alineamientos con las marcas del horizonte más conspicuas visibles desde un conjunto de estaciones de arte rupestre, o de direcciones definidas por los propios grabados y pinturas, etc. Desde la opción de Menú podemos crear un nuevo proyecto o abrir uno ya existente. En cualquier caso se mostrará una pestaña con el nombre del estudio y dos menús: Archivo y Análisis.
+El menú Archivo nos permite añadir nuevos alineamientos con la opción Nuevo alineamiento, Guardar el proyecto o Exportar el proyecto en forma de fichero CSV (Comma-Separated Values).
+El menú Análisis nos permite aplicar al estudio dos tipos de análisis: Estudio estadístico de probabilidad de alineamientos casuales, atendiendo a dos criterios: Rosenfeldt o Bernoulli, y Función de densidad de probabilidad.
+2.1.- Archivo
+2.1.1.- Añadir, eliminar y editar alineamientos
+La opción de menú Nuevo alineamiento permite añadir un nuevo alineamiento al estudio abierto. Se abrirá un cuadro de diálogo que requerirá introducir información relativa al origen o punto de observación y al propio alineamiento. La información requerida para el origen es su nombre y las coordenadas de su ubicación: latitud, longitud y altitud. El alineamiento, que demos identificar con un nombre en el campo Referencia, va a consistir en un valor de acimut y elevación que traduciremos finalmente en un valor de declinación astronómica. Podemos introducir directamente los valores de acimut y elevación o, si activamos la opción Coordenadas, las coordenadas de la referencia en el horizonte que, junto con las coordenadas del origen, definen el alineamiento. Es importante señalar, que si elegimos esta segunda modalidad para calcular el alineamiento, las coordenadas del origen y de la referencia deben ser precisas mientras que, si introducimos directamente los valores de acimut y elevación, las coordenadas del origen pueden ser aproximadas. Finalmente el alineamiento se añade a una tabla.
+Podemos eliminar un alineamiento del proyecto si lo seleccionamos, desplegamos su menú contextual y seleccionamos la opción Eliminar, o podemos modificar su información si elegimos la opción Editar del mismo menú contextual.
+2.1.2.- Guardar estudio
+La opción de menú Guardar permite almacenar el proyecto en un archivo con formato XML (eXtensible Markup Language) pero con extensión propietaria awb.
+2.1.3.- Exportar estudio
+La opción de menú Exportar permite exportar el proyecto en un archivo con formato CSV (Comma-Separated Values).
+2.1.4.- Operaciones con el alineamiento
+Al seleccionar un alineamiento del proyecto aparecerá en la derecha el panel relativo al alineamiento con dos pestañas Detalles, con información detallada del alineamiento, y Validación, que proporciona herramientas de validación que explicaremos más adelante.
+La pestaña Detalles muestra información detallada del alineamiento a la que podemos añadir una imagen descriptiva. Para ello pulsaremos el botón Actualizar que abrirá un cuadro de diálogo con todas las imágenes importadas en el proyecto y los botones Importar, Aceptar y Cancelar. Si pulsamos el botón Importar se abrirá un cuadro de diálogo de selección de archivos que utilizaremos para buscar la ubicación en el sistema de archivos de la imagen deseada, copiarla en la carpeta de imágenes del proyecto y mostrarla en el cuadro de diálogo de imágenes importadas. Si seleccionamos una de las imágenes importadas y pulsamos el botón Aceptar  asociaremos la imagen al alineamiento y la mostraremos en los Detalles del alineamiento. El botón Borrar elimina la asociación con la imagen.
+La pestaña Validación permite validar un alineamiento en relación con solsticios, equinoccios, fiestas de media estación y lunasticios. En el desplegable Fenómeno elegiremos el fenómeno a considerar que puede ser: Solsticio de invierno, Solsticio de verano, Imbolc/Samain, Beltaine/Lugnasad, Lunasticio Mayor Sur, Lunasticio Mayor Norte, Lunasticio Menor Sur, Lunasticio Menor Norte o Ninguno. En Año debemos introducir la fecha de referencia. Después de seleccionar el fenómeno cambiará el color de un led situado a la derecha: verde si el error de acimut  es inferior a 1º o rojo en caso contrario. Si la validación se ha realizado con éxito, es decir, si el error ha sido inferior a 1º, el fenómeno referenciado es actualizado en el campo Observaciones del alineamiento. Si el fenómeno seleccionado fuera Ninguno se borrará el contenido del campo Observaciones.
+2.2.- Análisis
+Este menú nos permite realizar dos tipos de análisis estadísticos: Estudio estadístico de probabilidad de alineamientos casuales y obtener una estimación de la Función de densidad de probabilidad con núcleo gaussiano de la población de declinaciones del estudio.
+2.2.1.- Estudio estadístico de probabilidad de alineamientos casuales
+Nuestro estudio consta de varios alineamientos medidos algunos de los cuales se consideran aciertos al haber sido validados mediante el procedimiento descrito en el apartado 2.1.4. Esta opción proporciona el valor de probabilidad de que los aciertos obtenidos entre el total responda a la simple casualidad. Podemos utilizar dos criterios: Bernoulli(poner referencia) y Rosenfeldt(poner referencia).
+2.2.2.- Función de densidad de probabilidad
+Esta opción permite obtener una estimación, utilizando un núcleo gaussiano, de la función de densidad de probabilidad de la población de declinaciones astronómicas que integran el estudio. Aparecerá un cuadro de diálogo que requiere introducir la desviación típica del núcleo gaussiano, las declinaciones inicial y final y el paso de declinación.
+3.- Simulación
+Hemos implementado los algoritmos de Meeus (poner referencia) para obtener las coordenadas ecuatoriales y horizontales del Sol, la Luna, los planetas visibles a simple vista (Mercurio, Venus, Marte, Júpiter y Saturno) o las estrellas incluidas en el catálogo. A partir de ellas ofrecemos las siguientes opciones.
+3.1.- Fenómeno estelar.
+Permite determinar las fechas de orto u ocaso heliaco u acrónico para una estrella del catálogo según el procedimiento descrito en el artículo (poner refrencia). 
+Al seleccionar esta opción aparecerán varios cuadros de diálogo que requieren introducir las coordenadas del punto de observación, el año, el acimut de la dirección considerada y la estrella. Se ejecuta entonces un algoritmo que recorre el año especificado y calcula el brillo del cielo en el momento en el que la estrella alcanza diariamente el acimut indicado. Finalmente se muestra una gráfica que muestra la evolución temporal del brillo del cielo y el brillo de la estrella cuya intersección señala el acontecimiento de los fenómenos heliaco o acrónico. También se muestran barras verticales que señalan el acontecimiento de los solsticios, equinoccios y fiestas de media estación. 
+3.2.- Evolución temporal variables astros
+Permite obtener una gráfica con la evolución temporal de las coordenadas ecuatoriales y horizontales del Sol, la Luna, los planetas visibles a simple vista (Mercurio, Venus, Marte, Júpiter y Saturno) o las estrellas incluidas en el catálogo. 
+Al seleccionar esta opción aparecerá un cuadro de diálogo que requiere introducir las coordenadas del punto de observación y otro que permite seleccionar las coordenadas a graficar. Este cuadro de diálogo muestra dos listas: la de la izquierda muestra las variables disponibles y la de la derecha las variables seleccionadas que serán graficadas. 
+El texto de cada variable incluye el nombre del astro al que se refiere y, después de una coma, el tipo de la coordenada. DE es declinación, AR es ascensión recta, A es acimut y h es elevación.
+El campo Filtro, cuando tiene contenido, permite mostrar en la lista de las variables disponibles solo aquellas cuyas descripción contiene el texto introducido. Por ejemplo, si introducimos el texto Sol en Filtro, solo veremos las variables Sol, DE, Sol, AR, Sol, A y Sol, h. Si el campo Filtro está vacío, se muestran todas las variables disponibles.
+El botón > copia las variables seleccionadas de la lista de variables disponibles en la lista final; El botón < elimina las variables deseadas de la lista final; El botón >> copia todas las variables disponibles en la lista final.
+Al pulsar el botón Aceptar aparecerá un cuadro de diálogo que requiere introducir la fecha inicial, la fecha final y el paso en días. Este paso puede ser decimal, de modo que si se desea un incremento de paso de, por ejemplo, 1 hora, debemos introducir el valor de 0.0417 (obtenido al dividir 1 día entre 24 horas). 
+Al Aceptar aparecerá una gráfica con la evolución temporal de las coordenadas especificadas desde la fecha inicial hasta la fecha final especificadas y con el paso determinado.
+3.3.- Primera Luna
+Esta opción permite graficar la fase, acimut y elevación de la Luna en el momento en el que se produce su primera aparición en el cielo atendiendo al procedimiento descrito en el artículo (poner refrencia) a partir de un acontecimiento solar determinado: Solsticio, equinoccio o fiesta de media estación.
+Al seleccionar esta opción aparecerán cuadros de diálogo que requieren introducir las coordenadas del punto de observación, del año inicial, el número de años y el acontecimiento solar a partir del cual se determina el acontecimiento de la primera luna. 
+3.4.- Última Luna
+Esta opción permite graficar la fase, acimut y elevación de la Luna en el momento en el que se produce su primera ocultación en el cielo atendiendo al procedimiento descrito en el artículo (poner refrencia) a partir de un acontecimiento solar determinado: Solsticio, equinoccio o fiesta de media estación.
+Al seleccionar esta opción aparecerán cuadros de diálogo que requieren introducir las coordenadas del punto de observación, del año inicial, el número de años y el acontecimiento solar a partir del cual se determina el acontecimiento de la última luna.
+3.5.- Conjunción Saturno-Aldebarán
+En elaboración
+3.6.- Calendario
+Permite obtener las fechas en las que acontecen los hitos del ciclo solar: solsticios, equinoccios y fiestas de media estación para el año especificado. Para su cálculo se ha seguido el procedimiento detallado en el artículo (poner referencia).
+4.- Gráficas
+Las gráficas constituyen uno de los recursos principales para ofrecer al usuario los resultados procesados de manera visual y permitir su exportación en ficheros con formato CSV (Comma-Separated Values). 
+Las variables graficadas están agrupadas en categorías, de modo que cada categoría esté asociado a un eje. 
+Podemos modificar el color de fondo, el color de la rejilla, el color del marco, el color de los ejes y el tamaño de la fuente haciendo doble click en el fondo de la grafica.
+Para modificar el color, grosor o marcador (símbolo) de una serie de datos debemos hacer doble click sobre su nombre, en la parte inferior del grafico. Observaremos que al pasar el ratón sobre el nombre cambia el fondo a color azul.
+Para modificar el valor inferior, superior o el espacio de un eje debemos hacer doble click en la fila en la que se agrupan los nombres de la series que lo componen, pero fuera de cualquiera de ellas. Observaremos que al pasar el ratón sobre este fila cambia el color del fondo a azul.
+Si desplegamos el menú contextual de la gráfica podremos acceder a las opciones: Imprimir que envía a la impresora la gráfica, Copiar al portapapeles que copia en el portapapeles la gráfica como mapa de bits y Exportar valores que permite exportar los valores graficados en un fichero CSV.
+5.- Registros
+La aplicación crea la carpeta AWB en el directorio HOME del usuario. Dentro de esta se encuentra la carpeta LOG que contiene los ficheros de registro de la aplicación. 
