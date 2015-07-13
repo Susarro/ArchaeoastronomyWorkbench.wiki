@@ -1,8 +1,9 @@
-Un **Estudio** es un conjunto homogéneo de direcciones celestes que vamos a analizar con el fin de obtener su patrón de alineamientos principales y poder valorar la intencionalidad respecto a un esquema definido por  solsticios, equinoccios, fiestas de media estación y lunasticios. Este conjunto puede ser una población de orientaciones del eje principal de cierto tipo de monumentos, o de alineamientos con las marcas del horizonte más conspicuas visibles desde un conjunto de estaciones de arte rupestre, o de direcciones definidas por los propios grabados y pinturas, etc. Desde la opción de **Menú** podemos crear un nuevo proyecto o abrir uno ya existente. En cualquier caso se mostrará una pestaña con el nombre del estudio y dos menús: **Archivo** y **Análisis**.
+Un **Estudio** es un conjunto homogéneo de direcciones celestes que vamos a analizar con el fin de obtener su patrón de alineamientos principales y poder valorar la intencionalidad respecto a un esquema definido por  solsticios, equinoccios, fiestas de media estación y lunasticios [1]. Este conjunto puede ser una población de orientaciones del eje principal de cierto tipo de monumentos, o de alineamientos con las marcas del horizonte más conspicuas visibles desde un conjunto de estaciones de arte rupestre, o de direcciones definidas por los propios grabados y pinturas, etc. Desde la opción de **Menú** podemos crear un nuevo proyecto o abrir uno ya existente. En cualquier caso se mostrará una pestaña con el nombre del estudio y dos menús: **Archivo** y **Análisis**.
 
 
-El menú Archivo nos permite añadir nuevos alineamientos con la opción Nuevo alineamiento, Guardar el proyecto o Exportar el proyecto en forma de fichero CSV (Comma-Separated Values).
-El menú Análisis nos permite aplicar al estudio dos tipos de análisis: Estudio estadístico de probabilidad de alineamientos casuales, atendiendo a dos criterios: Rosenfeldt o Bernoulli, y Función de densidad de probabilidad.
+El menú **Archivo** nos permite añadir nuevos alineamientos con la opción Nuevo alineamiento, Guardar el proyecto o Exportar el proyecto en forma de fichero CSV (Comma-Separated Values).
+
+El menú **Análisis** nos permite aplicar al estudio dos tipos de análisis: **Estudio estadístico de probabilidad** de alineamientos casuales, atendiendo a dos criterios: Rosenfeldt o Bernoulli, y **Función de densidad de probabilidad**.
 
 # 1.- Archivo
 
@@ -39,3 +40,9 @@ Nuestro estudio consta de varios alineamientos medidos algunos de los cuales se 
 ## 2.2.- Función de densidad de probabilidad
 
 Esta opción permite obtener una estimación, utilizando un núcleo gaussiano, de la función de densidad de probabilidad de la población de declinaciones astronómicas que integran el estudio. Aparecerá un cuadro de diálogo que requiere introducir la desviación típica del núcleo gaussiano, las declinaciones inicial y final y el paso de declinación.
+
+# Referencias
+
+[1] GONZÁLEZ, M.A., [La génesis del calendario: el calendario prehistórico](http://asturiense.blogspot.com.es/2011/11/la-genesis-del-calendario-el-calendario.html), Asturiensis Prouincia Indigena, 2011
+
+[2] GONZÁLEZ, M.A., [Lunasticio](http://asturiense.blogspot.com.es/2012/07/lunasticio.html), Asturiensis Prouincia Indigena, 2012
