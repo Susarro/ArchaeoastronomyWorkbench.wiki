@@ -1,6 +1,4 @@
-1.- Introducción
-
-Archaeoastronomy Work Bench es una aplicación, en desarrollo, que:
+Archaeoastronomy Workbench es una aplicación, en desarrollo, que:
 
 * Proporciona herramientas geodésicas, estadísticas y gráficas para el estudio del potencial astronómico de direcciones reconocidas en restos arqueológicos bien en relación con el paisaje, bien por la orientación de las estructuras o elementos que lo integran.
 
