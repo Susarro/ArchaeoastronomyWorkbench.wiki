@@ -35,7 +35,7 @@ Este menú nos permite realizar dos tipos de análisis estadísticos: **Estudio 
 
 ## 2.1.- Estudio estadístico de probabilidad de alineamientos casuales
 
-Nuestro estudio consta de varios alineamientos medidos algunos de los cuales se consideran aciertos al haber sido validados mediante el procedimiento descrito en el apartado 2.1.4. Esta opción proporciona el valor de probabilidad de que los aciertos obtenidos entre el total responda a la simple casualidad. Podemos utilizar dos criterios: **Bernoulli**(poner referencia) y **Rosenfeldt**(poner referencia).
+Nuestro estudio consta de varios alineamientos medidos algunos de los cuales se consideran aciertos al haber sido validados mediante el procedimiento descrito en el apartado 2.1.4. Esta opción proporciona el valor de probabilidad de que los aciertos obtenidos entre el total responda a la simple casualidad. Podemos utilizar dos criterios: Proceso de **Bernoulli**[3] y **Rosenfeldt**[4].
 
 ## 2.2.- Función de densidad de probabilidad
 
@@ -46,3 +46,7 @@ Esta opción permite obtener una estimación, utilizando un núcleo gaussiano, d
 [1] GONZÁLEZ, M.A., [La génesis del calendario: el calendario prehistórico](http://asturiense.blogspot.com.es/2011/11/la-genesis-del-calendario-el-calendario.html), Asturiensis Prouincia Indigena, 2011
 
 [2] GONZÁLEZ, M.A., [Lunasticio](http://asturiense.blogspot.com.es/2012/07/lunasticio.html), Asturiensis Prouincia Indigena, 2012
+
+[3] RUGGLES, C.L.N., Astronomy in prehistoric Britain and Ireland, Yale University Press, 1999. pp. 42-43
+
+[4] ROSENFELDT, G., A statistical method of evaluating megalithic observatories, Archaeoastronomy nº 7, Journal for the History of Astronomy, XV, 1984, pp. S111-S118
