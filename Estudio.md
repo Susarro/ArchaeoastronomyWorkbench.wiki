@@ -11,7 +11,7 @@ El menú **Análisis** nos permite aplicar al estudio dos tipos de análisis: **
 
 La opción de menú **Nuevo alineamiento** permite añadir un nuevo alineamiento al estudio abierto. Se abrirá un cuadro de diálogo que requerirá introducir información relativa al origen o punto de observación y al propio alineamiento. La información requerida para el origen es su nombre y las coordenadas de su ubicación: latitud, longitud y altitud. El alineamiento, que debemos identificar con un nombre en el campo **Referencia**, va a consistir en un valor de acimut y elevación que traduciremos finalmente en un valor de declinación astronómica. Podemos introducir directamente los valores de acimut y elevación o, si activamos la opción **Coordenadas**, las coordenadas de la referencia en el horizonte que, junto con las coordenadas del origen, definen el alineamiento. Es importante señalar, que si elegimos esta segunda modalidad para calcular el alineamiento, las coordenadas del origen y de la referencia deben ser precisas mientras que, si introducimos directamente los valores de acimut y elevación, las coordenadas del origen pueden ser aproximadas. Finalmente el alineamiento se añade a una tabla.
 
-Podemos eliminar un alineamiento del proyecto si lo seleccionamos, desplegamos su menú contextual y seleccionamos la opción Eliminar, o podemos modificar su información si elegimos la opción **Editar** del mismo menú contextual.
+Podemos eliminar un alineamiento del proyecto si lo seleccionamos, desplegamos su menú contextual y seleccionamos la opción **Eliminar**, o podemos modificar su información si elegimos la opción **Editar** del mismo menú contextual.
 
 ## 1.2.- Guardar estudio
 
