@@ -1,10 +1,8 @@
-Hemos implementado los algoritmos de Meeus (poner referencia) para obtener las coordenadas ecuatoriales y horizontales del Sol, la Luna, los planetas visibles a simple vista (Mercurio, Venus, Marte, Júpiter y Saturno) o las estrellas incluidas en el catálogo. A partir de ellas ofrecemos las siguientes opciones.
-
+Hemos implementado los algoritmos de Meeus[1] para obtener las coordenadas ecuatoriales y horizontales del Sol, la Luna, los planetas visibles a simple vista (Mercurio, Venus, Marte, Júpiter y Saturno) o las estrellas incluidas en el catálogo. A partir de ellas ofrecemos las siguientes opciones.
 
 # 1.- Fenómeno estelar
 
-
-Permite determinar las fechas de orto u ocaso heliaco u acrónico para una estrella del catálogo según el procedimiento descrito en el artículo (poner refrencia). 
+Permite determinar las fechas de orto u ocaso heliaco u acrónico para una estrella del catálogo según el procedimiento descrito en el artículo [El estudio de los fenómenos estelares en los santuarios prehistóricos](http://asturiense.blogspot.com.es/2015/02/el-estudio-de-los-fenomenos-estelares.html)[2]. 
 
 Al seleccionar esta opción aparecerán varios cuadros de diálogo que requieren introducir las coordenadas del punto de observación, el año, el acimut de la dirección considerada y la estrella. Se ejecuta entonces un algoritmo que recorre el año especificado y calcula el brillo del cielo en el momento en el que la estrella alcanza diariamente el acimut indicado. Finalmente se muestra una gráfica que muestra la evolución temporal del brillo del cielo y el brillo de la estrella cuya intersección señala el acontecimiento de los fenómenos heliaco o acrónico. También se muestran barras verticales que señalan el acontecimiento de los solsticios, equinoccios y fiestas de media estación. 
 
@@ -44,3 +42,8 @@ En elaboración
 # 3.6.- Calendario
 
 Permite obtener las fechas en las que acontecen los hitos del ciclo solar: solsticios, equinoccios y fiestas de media estación para el año especificado. Para su cálculo se ha seguido el procedimiento detallado en el artículo (poner referencia)
+
+# Referencias
+[1] MEEUS, J., Astronomical algorithms, Willmann-Bell, 1991
+
+[2] GONZÁLEZ, M.A., [El estudio de los fenómenos estelares en los santuarios prehistóricos](http://asturiense.blogspot.com.es/2015/02/el-estudio-de-los-fenomenos-estelares.html), Asturiensis Prouincia Indigena, 2015
