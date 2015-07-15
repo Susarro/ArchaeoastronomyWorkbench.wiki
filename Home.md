@@ -15,6 +15,8 @@ Archaeoastronomy Workbench es una aplicación, en desarrollo, que:
 
 3.- [Graficado](https://github.com/Susarro/ArchaeoastronomyWorkbench/wiki/Graficado)
 
+4.- [Distribución](https://github.com/Susarro/ArchaeoastronomyWorkbench/wiki/Distribuci%C3%B3n)
+
 # Notas
 
 En lo sucesivo, es importante señalar que equinoccio no se refiere al equinoccio astronómico o verdadero (es decir, cuando la declinación solar es nula) sino al punto medio, en días, entre los solsticios [1]. 
