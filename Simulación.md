@@ -23,27 +23,47 @@ Al pulsar el botón **Aceptar** aparecerá un cuadro de diálogo que requiere in
 
 Al aceptar aparecerá una gráfica con la evolución temporal de las coordenadas especificadas desde la fecha inicial hasta la fecha final especificadas y con el paso determinado.
 
-# 3.- Primera Luna
+# 3.- Luna
 
-Esta opción permite graficar la fase, acimut y elevación de la Luna en el momento en el que se produce su primera aparición en el cielo atendiendo al procedimiento descrito en el artículo (poner refrencia) a partir de un acontecimiento solar determinado: Solsticio, equinoccio o fiesta de media estación.
+Permite determinar dos tipos de objetivos astronómicos lunisolares: (a) La fecha en la que se produce la primera aparición u ocultación de la Luna a partir del acontecimiento de un solsticio, equinoccio o fiesta de media estación. (b) La fecha en la que se produce la coincidencia de acimutes en la salida del Sol y la Luna llena, denominado "equinoccio megalítico" [4].
+
+## Primera Luna
+
+Esta opción permite graficar la fase, acimut y elevación de la Luna en el momento en el que se produce su primera aparición en el cielo atendiendo al procedimiento descrito en el artículo [3] a partir de un acontecimiento solar determinado: Solsticio, equinoccio o fiesta de media estación.
 
 Al seleccionar esta opción aparecerán cuadros de diálogo que requieren introducir las coordenadas del punto de observación, del año inicial, el número de años y el acontecimiento solar a partir del cual se determina el acontecimiento de la primera luna. 
 
-# 4.- Última Luna
+## Última Luna
 
-Esta opción permite graficar la fase, acimut y elevación de la Luna en el momento en el que se produce su primera ocultación en el cielo atendiendo al procedimiento descrito en el artículo (poner refrencia) a partir de un acontecimiento solar determinado: Solsticio, equinoccio o fiesta de media estación.
+Esta opción permite graficar la fase, acimut y elevación de la Luna en el momento en el que se produce su primera ocultación en el cielo atendiendo al procedimiento descrito en el artículo [3] a partir de un acontecimiento solar determinado: Solsticio, equinoccio o fiesta de media estación.
 
 Al seleccionar esta opción aparecerán cuadros de diálogo que requieren introducir las coordenadas del punto de observación, del año inicial, el número de años y el acontecimiento solar a partir del cual se determina el acontecimiento de la última luna.
 
-# 3.5.- Conjunción Saturno-Aldebarán
+## Equinoccio megalítico
 
-En elaboración
+Esta opción permite graficar los acimutes del Sol y la Luna cuando se produce su cruce atendiendo al procedimiento descrito en [4].
 
-# 3.6.- Calendario
+Al seleccionar esta opción aparecerán cuadros de diálogo que requieren introducir las coordenadas del punto de observación, del año inicial, el número de años y el acontecimiento solar a partir del cual se determina el acontecimiento del fenómeno.
 
-Permite obtener las fechas en las que acontecen los hitos del ciclo solar: solsticios, equinoccios y fiestas de media estación para el año especificado. Para su cálculo se ha seguido el procedimiento detallado en el artículo (poner referencia)
+# 3.- Coincidencia en elevación planeta-estrella
+
+Permite obtener los acimutes y declinaciones de la conjunción entre un planeta considerando este como el momento de coincidencia de elevaciones de ambos durante su salida o puesta. Está especialmente orientado a resolver la coincidencia en elevación entre Saturno y Aldebarán [5].
+
+Al seleccionar esta opción aparecerán cuadros de diálogo que requieren introducir las coordenadas del punto de observación, el intervalo temporal, la estrella, el planeta y si la coincidencia se busca en la salida o en la puesta. 
+
+# 4.- Calendario
+
+Permite obtener las fechas en las que acontecen los hitos del ciclo solar: solsticios, equinoccios y fiestas de media estación para el año especificado. Para su cálculo se ha seguido el procedimiento detallado en el artículo [6].
 
 # Referencias
 [1] MEEUS, J., Astronomical algorithms, Willmann-Bell, 1991
 
 [2] GONZÁLEZ, M.A., [El estudio de los fenómenos estelares en los santuarios prehistóricos](http://asturiense.blogspot.com.es/2015/02/el-estudio-de-los-fenomenos-estelares.html), Asturiensis Prouincia Indigena, 2015
+
+[3] GONZÁLEZ GARCÍA, C., COSTA FERRER, L., BELMONTE, J. A., Solarist vs Lunatics: modelling patterns in megalithic astronomy, Lights and Shadows in Cultural Astronomy, 2007, pp. 23-30; ODEH, M. SH., New Criterion for Lunar Crescent Visibility, Experimental Astronomy, 18, 2004, pp. 39-64
+
+[4] MARCIANO DA SILVA, C, The Spring Full Moon, Journal for History of Astronomy, v. 3, 4, pp. 475-478
+
+[5] GONZÁLEZ, M.A., [Fecha Juliana y calendarios Gregoriano y Juliano]( http://asturiense.blogspot.com.es/2011/09/fecha-juliana-y-calendarios-gregoriano.html), Asturiensis Prouincia Indigena, 2011
+
+[6] GONZÁLEZ, M.A., [La génesis del calendario: el calendario prehistórico](http://asturiense.blogspot.com.es/2011/11/la-genesis-del-calendario-el-calendario.html), Asturiensis Prouincia Indigena, 2011
