@@ -1,38 +1,31 @@
-Archaeoastronomy Workbench es una aplicación, en desarrollo, que:
+Archaeoastronomy Workbench is a software that:
 
-1. Proporciona herramientas geodésicas, estadísticas y gráficas para el estudio del potencial astronómico de direcciones reconocidas en restos arqueológicos bien en relación con el paisaje, bien por la orientación de las estructuras o elementos que lo integran.
-1. Permite obtener de manera gráfica y numérica la evolución en el tiempo de las coordenadas ecuatoriales (DE y AR) y horizontales (A y h) del Sol, la Luna, los planetas visibles a simple vista (Mercurio, Venus, Marte, Júpiter y Saturno) o las estrellas incluidas en el catálogo.
-1. Permite determinar la fecha en la que se producen los fenómenos heliacos y acrónicos de las estrellas incluidas en el catálogo.
-1. Permite determinar dos tipos de objetivos astronómicos lunisolares:
-   (a) La fecha en la que se produce la primera aparición u ocultación de la Luna a partir del acontecimiento de un solsticio, equinoccio o fiesta de media estación [1].
-   (b) La fecha en la que se produce la coincidencia de acimutes en la salida del Sol y la Luna llena, denominado "equinoccio megalítico" [2].
-1. Permite determinar la coincidencia en elevación en la salida o puesta entre un planeta y una estrella. Está pensado a resolver la coincidencia en elevación entre Saturno y Aldebarán [3].
-1. Permite obtener las fechas en las que se producen los solsticios, equinoccios y fiestas de media estación para un año especificado.
+* Provides geodesic, statistical and ghraphical tools for the study of the astronomical meaning of alignments recognised in archaeological sites either in relation to landscape or to the orientation of their structures and elements.
 
-# Índice
+* Allows to get the temporal evolution of equatorial (DE and AR) and horizontal (A and h) coordinates of Sun, Moon, the planets visible to the naked eye (Mercury, Venus, Mars, Jupiter and Saturn) and some stars included in a catalogue in a graphical and numeric way.
 
-1.- [Estudio](https://github.com/Susarro/ArchaeoastronomyWorkbench/wiki/Estudio)
+* Allows to calculate the date of heliacal and acronic risings and settings of the stars included a catalogue.
 
-2.- [Simulación](https://github.com/Susarro/ArchaeoastronomyWorkbench/wiki/Simulaci%C3%B3n)
+* Allows to calculate two lunisolar archaeoastronomical targets: (a) the date of the first or last Moon since the occurrence of a solstice, equinox or cross-quarter festival [1]. (b) The date of coincidence in azimuths of the setting Sun and the full Moon, named Spring Full Moon or "Megalithic equinox" [2].
 
-3.- [Graficado](https://github.com/Susarro/ArchaeoastronomyWorkbench/wiki/Graficado)
+* Allows to calculate the coincidence in altitude of a planet and a star in the rising or in the setting. Its aim is to resolve the coincidence in altitude of Saturn and Aldebaran accounted by Plutarch in De Facie in Orbe Lunae, 26: "Now when at intervals of thirty years the star of Cronus, which we call ‘Splendent’ but they, our author said, call ‘Nightwatchman,’ enters the sign of the Bull, they, having spent a long time in preparation for the sacrifice and the [expedition]" [3].
 
-4.- [Distribución](https://github.com/Susarro/ArchaeoastronomyWorkbench/wiki/Distribuci%C3%B3n)
+* Allows to calculate the dates of occurrence of solstices, equinoxes and cross-quarter festivales for a given year.
 
-# Notas
+Archaeoastronomy Workbench application needs at least a 1.8 Java Runtime Environment (JRE) wich can be downloaded from [here](https://java.com/es/download/). 
 
-En lo sucesivo, es importante señalar que equinoccio no se refiere al equinoccio astronómico o verdadero (es decir, cuando la declinación solar es nula) sino al punto medio, en días, entre los solsticios [4]. 
+Its deployment is done in Openshift from this [link](http://archaeoastronomyworkbench-asturiense.rhcloud.com/asturiense/index.html) 
 
-También, que los valores de año son un valor entero que será positivo para años posteriores al cambio de era o negativos antes del cambio de era. El valor 0 equivale al 1 a.C. A partir de 1582 el año se refiere al calendario Gregoriano, mientras que antes de esa fecha, incluso antes del cambio de era, se refiere al calendario Juliano [5].
+As it is deployed using Java Web Start it needs to be signed. For this reason a key and a public certificate was created to be imported onto machines that should trust me. The procedure to import this certificate is as follows:
 
-# Referencias
+In MS Windows open the [java Control Panel](https://docs.oracle.com/javase/7/docs/technotes/guides/jweb/jcp/jcp.html), navigate to Security -> Manage Certificates, select Certificate Type: “Signer CA”  and import the *.csr certificate that can be obtained from [here](http://archaeoastronomyworkbench-asturiense.rhcloud.com/asturiense/AsturienseStore.csr).
+
+Also you would need to add http://archaeoastronomyworkbench-asturiense.rhcloud.com/asturiense/ to the Exception Site list.
+
+# Reference
 
 [1]  GONZÁLEZ GARCÍA, C., COSTA FERRER, L., BELMONTE, J. A., Solarist vs Lunatics: modelling patterns in megalithic astronomy, Lights and Shadows in Cultural Astronomy, 2007, pp. 23-30; ODEH, M. SH., New Criterion for Lunar Crescent Visibility, Experimental Astronomy, 18, 2004, pp. 39-64
 
 [2] MARCIANO DA SILVA, C, The Spring Full Moon, Journal for History of Astronomy, v. 3, 4, pp. 475-478
 
 [3] GONZÁLEZ, M.A., [La era de Saturno](http://asturiense.blogspot.com.es/2015/08/la-era-de-saturno_10.html), Asturiensis Prouincia Indigena, 2015
-
-[4] GONZÁLEZ, M.A., [La génesis del calendario: el calendario prehistórico](http://asturiense.blogspot.com.es/2011/11/la-genesis-del-calendario-el-calendario.html), Asturiensis Prouincia Indigena, 2011
-
-[5] GONZÁLEZ, M.A., [Fecha Juliana y calendarios Gregoriano y Juliano]( http://asturiense.blogspot.com.es/2011/09/fecha-juliana-y-calendarios-gregoriano.html), Asturiensis Prouincia Indigena, 2011
